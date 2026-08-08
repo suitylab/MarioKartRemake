@@ -1,0 +1,19 @@
+{
+  "name": "mario-kart-remake",
+  "version": "1.0.0",
+  "description": "A vibrant, party-style kart racing game built with Three.js and TypeScript",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.160.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10"
+  }
+}

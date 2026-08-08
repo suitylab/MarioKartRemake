@@ -1,0 +1,53 @@
+/* ============================================
+   全局样式表 - Mario Kart Remake
+   负责设置游戏容器的基本布局和全局字体
+   ============================================ */
+
+/* 设置 html 和 body 元素：
+   - 高度占满整个视口
+   - 去除默认外边距
+   - 隐藏溢出内容，防止出现滚动条 */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* 游戏容器：
+   - 占满整个视口
+   - 作为 Three.js 渲染器的挂载点 */
+#game-container {
+  width: 100%;
+  height: 100%;
+  /* 深色背景作为 WebGL 初始化前的回退颜色 */
+  background-color: #1a1a2e;
+  /* 防止容器内元素溢出 */
+  overflow: hidden;
+}
+
+/* 全局字体设置：
+   - 使用卡通风格的字体栈
+   - 优先使用圆润、可爱的字体 */
+body {
+  /* 卡通字体栈：优先使用系统自带的卡通字体，回退到通用字体 */
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', 'Segoe UI', 'Arial', sans-serif;
+  /* 设置默认文字颜色为白色，与深色背景形成对比 */
+  color: #ffffff;
+  /* 禁止用户选择文本，避免游戏过程中误选 */
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* 确保 canvas 元素正确显示 */
+canvas {
+  display: block;
+  /* 防止 canvas 出现内边距或边框 */
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+}
