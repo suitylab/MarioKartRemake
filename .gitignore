@@ -31,6 +31,10 @@ pnpm-debug.log*
 .env.local
 .env.*.local
 
+# Wrangler 本地状态
+.wrangler/
+.wrangler/state/v3/observability/miniflare-wobs-trace-store
+
 # 临时文件
 *.tmp
 *.temp
